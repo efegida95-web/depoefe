@@ -1,0 +1,20 @@
+{
+  "name": "Efe Gıda Satış Sistemi",
+  "short_name": "Efe Gıda",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "https://efkanefe.mahaal.online/_next/image?url=https%3A%2F%2Fs3.eu-west-3.amazonaws.com%2Fimages.api.invyad.com%2F2703747%2Foslf5c67db4-b456-4189-97e7-07f28aca82c9.png&w=192&q=75",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://efkanefe.mahaal.online/_next/image?url=https%3A%2F%2Fs3.eu-west-3.amazonaws.com%2Fimages.api.invyad.com%2F2703747%2Foslf5c67db4-b456-4189-97e7-07f28aca82c9.png&w=512&q=75",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

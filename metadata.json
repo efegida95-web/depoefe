@@ -1,0 +1,7 @@
+{
+  "name": "ppyraz yazılım Satış Sistemi",
+  "description": "A comprehensive sales receipt and management application for wholesale businesses, featuring product/customer management, reporting, and multiple export options.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
